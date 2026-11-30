@@ -1,11 +1,11 @@
 ﻿$ErrorActionPreference = 'Stop'
 $packageName    = 'duplicati'
-$version        = '2.4.1.1'
+$version        = '2.4.1.2'
 $toolsDir       = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url            = 'https://github.com/duplicati/duplicati/releases/download/v2.4.1.1_stable_2026-11-25/duplicati-2.4.1.1_stable_2026-11-25-win-x86-gui.msi' 
-$checksum       = '66A14D8A1FFA67C13580BAD84521B9F24F4418DEE9441DA8C37DA91A04A727FF'
-$url64          = 'https://github.com/duplicati/duplicati/releases/download/v2.4.1.1_stable_2026-11-25/duplicati-2.4.1.1_stable_2026-11-25-win-x64-gui.msi' 
-$checksum64     = '11F908CB3C52E50215B97217D06ECA752224AEB3010CECFE2E9ED867AF1E7D6A'
+$url            = 'https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x86-gui.msi' 
+$checksum       = '5DC6C9BD74B9CF28D01B9631BCE503CE8700986B12DB4D5BFDAD26A93EB2CEC2'
+$url64          = 'https://github.com/duplicati/duplicati/releases/download/v2.4.1.2_stable_2026-11-30/duplicati-2.4.1.2_stable_2026-11-30-win-x64-gui.msi' 
+$checksum64     = '37A2D505470D21EB288E77B71A2C48187DB728955C7A43074F75191E1296CBC3'
 
 $packageArgs = @{
   packageName    = $packageName
