@@ -1,9 +1,9 @@
 ﻿$ErrorActionPreference = 'Stop'
 $packageName = 'qownnotes'
-$version     = '26.12.0'
+$version     = '26.12.1'
 $toolsDir    = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url         = 'https://github.com/pbek/QOwnNotes/releases/download/v26.12.0/QOwnNotes.zip'
-$checksum    = '109934AFE80691A92DC089DF7B1B38E68A22D67680C41BCD1C74CA663FF8132B'
+$url         = 'https://github.com/pbek/QOwnNotes/releases/download/v26.12.1/QOwnNotes.zip'
+$checksum    = '1054EC577167BE3A8FBD99E8DF368F40CC4D8D340AE16561CD237F54FB101503'
 $checksumType = 'sha256'
 
 # First, download the ZIP file
