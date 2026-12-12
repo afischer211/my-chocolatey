@@ -1,11 +1,11 @@
 ﻿$ErrorActionPreference = 'Stop'
 $packageName    = 'duplicati'
-$version        = '2.4.1.104-canary'
+$version        = '2.4.2.100-canary'
 $toolsDir       = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $url            = ''
 $checksum       = ''
-$url64          = 'https://github.com/duplicati/duplicati/releases/download/v2.4.1.104_canary_2026-11-28/duplicati-2.4.1.104_canary_2026-11-28-win-x64-gui.msi'
-$checksum64     = 'BF028317E1EDAF952D52C89A1B419ECBEE4134BB4E09E49C29E961DF4CF00C26'
+$url64          = 'https://github.com/duplicati/duplicati/releases/download/v2.4.2.100_canary_2026-12-12/duplicati-2.4.2.100_canary_2026-12-12-win-x64-gui.msi'
+$checksum64     = '2BDE94F05D5B3E711323EA64ADAA6A260D04E57F2F223A748046629E69FEC81F'
 
 $packageArgs = @{
   packageName    = $packageName
