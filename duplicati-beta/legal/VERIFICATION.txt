@@ -13,7 +13,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x64: https://github.com/duplicati/duplicati/releases/download/v2.4.2.0_beta_2026-12-05/duplicati-2.4.2.0_beta_2026-12-05-win-x64-gui.msi
+   x64: https://github.com/duplicati/duplicati/releases/download/v2.4.2.1_beta_2026-12-16/duplicati-2.4.2.1_beta_2026-12-16-win-x64-gui.msi
 
    to download the msi.
 
@@ -21,4 +21,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: C0E54976A0CCCC6D6FACA8C79D0BDA71C67E8FAD690F0B85A05D11F9E34ABFD1
+   checksum64: 43503AC7660A4FB2D650FA9D1880110B5F90BF1BC3DC07AD3EC3E3EC1C1BF951
