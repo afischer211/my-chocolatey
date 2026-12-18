@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x32: https://github.com/pbek/QOwnNotes/releases/download/v26.12.9/QOwnNotes.zip
+   x32: https://github.com/pbek/QOwnNotes/releases/download/v26.12.10/QOwnNotes.zip
 
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum32: AFE5DDEA65993161CC10DE64BD402B1D46E511D5F15203FB239A42A740253D5C
+   checksum32: 259D2050C098B798F3BE70AABF8F35D42805F6A66C56EB9BD8B9E5BF1F2B0925
