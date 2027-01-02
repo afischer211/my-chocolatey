@@ -7,7 +7,7 @@ Package can be verified like this:
 
 1. Go to
 
-   x64: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe
+   x64: https://github.com/laurent22/joplin/releases/download/v3.7.28/Joplin-Setup-3.7.28.exe
 
    to download the zip.
 
@@ -15,4 +15,4 @@ Package can be verified like this:
    - Use powershell function 'Get-FileHash'
    - Use Chocolatey utility 'checksum.exe'
 
-   checksum64: B05FC4B5655FF0710163901B6753AB2DFF85AFBBFA95462B447AFE0AC995F947
+   checksum64: E041157BDBABE67CFD96D291F5A2A798FFD69086BD7D8655C2C853DE88EDD362

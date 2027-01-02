@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
 $packageName  = 'joplin'
-$version      = '3.7.27'
-$url          = 'https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe'
-$checksum     = 'B05FC4B5655FF0710163901B6753AB2DFF85AFBBFA95462B447AFE0AC995F947'
+$version      = '3.7.28'
+$url          = 'https://github.com/laurent22/joplin/releases/download/v3.7.28/Joplin-Setup-3.7.28.exe'
+$checksum     = 'E041157BDBABE67CFD96D291F5A2A798FFD69086BD7D8655C2C853DE88EDD362'
 $checksumType = 'sha256'
 
 $packageArgs = @{
